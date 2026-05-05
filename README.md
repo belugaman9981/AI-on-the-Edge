@@ -1,0 +1,2 @@
+# AI-on-the-Edge
+"Are you guys ready to learn AI? Will you be one of those that Thrives, or one that does not Survive? AI will be the biggest opportunity of the next hundred years, but at the same time many will be destroyed by it. In this class, I should you how you can be a 'Driver' of AI, not one who is destroyed by it. This video is a class introduction and overview of the new class "AI on the Edge". In this class you will need the following hardware:"
